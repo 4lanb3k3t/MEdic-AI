@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MedAI</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+</head>
+<body>
+<header class="bg-gradient text-white p-4 text-center shadow-lg">
+<h1>MedAI 🤖</h1>
+<p>AI-powered patient symptom analyzer</p>
+</header>
+
+<div class="container my-4">
+<h2>Введите данные пациента</h2>
+<div id="error-message" class="text-danger mb-2"></div>
+<form id="contact-form">
+<input type="text" id="name" placeholder="Имя" class="form-control mb-2">
+<textarea id="symptoms" placeholder="Опишите симптомы" class="form-control mb-2"></textarea>
+<button type="submit" class="btn btn-primary btn-lg w-100">Анализировать</button>
+</form>
+
+<div id="result" class="mt-4 p-3 border rounded shadow-sm"></div>
+
+<h3 class="mt-5">История пациентов</h3>
+<div id="history" class="row"></div>
+</div>
+
+<footer class="bg-dark text-white text-center p-3 mt-5">© 2026 MedAI</footer>
+<script src="script.js"></script>
+</body>
+</html>
